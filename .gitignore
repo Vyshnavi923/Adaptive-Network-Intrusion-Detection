@@ -1,7 +1,22 @@
+# Python environments
 .venv/
+.venv_tf_test/
 venv/
+
+# Python cache
 __pycache__/
 *.pyc
-models/**/*.joblib
-models/**/*.keras
-outputs/**
+*.pyo
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# Model backups
+models/previous_backup/
+
+# Temporary adaptive model checkpoints
+models/lstm/lstm_adaptive_candidate_*.keras
+
+# Generated outputs
+outputs/

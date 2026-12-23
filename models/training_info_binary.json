@@ -1,0 +1,32 @@
+{
+  "mode": "binary",
+  "class_names": [
+    "Normal",
+    "Attack"
+  ],
+  "num_classes": 2,
+  "sequence_length": 5,
+  "top_k": 20,
+  "total_processed_features": 118,
+  "epochs_requested": 30,
+  "epochs_trained": 30,
+  "batch_size": 128,
+  "lstm_units": 64,
+  "dense_units": 32,
+  "dropout": 0.3,
+  "learning_rate": 0.001,
+  "training_seconds": 297.30004380003083,
+  "rf_training_seconds": 11.770354300038889,
+  "lstm_training_seconds": 285.52968949999195,
+  "prediction_seconds": 1.045745400013402,
+  "timestamp": "2026-12-23T11:10:27+00:00",
+  "model_version": "adaptive_updated",
+  "window_alignment_note": "Causal left-edge padding is applied to the first (sequence_length - 1) rows so every record receives a 1-to-1 aligned prediction. Windows follow file row order as an experimental approximation, not proven chronological timestamps.",
+  "binary_classes": {
+    "0": "Normal",
+    "1": "Attack"
+  },
+  "update_seconds": 488.5900349000003,
+  "retrained_on_replay_samples": 35000,
+  "retrained_on_new_samples": 11272
+}

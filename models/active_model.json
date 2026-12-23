@@ -1,0 +1,11 @@
+{
+  "active_mode": "binary",
+  "class_names": [
+    "Normal",
+    "Attack"
+  ],
+  "timestamp": "2026-12-23T11:10:27+00:00",
+  "model_version": "adaptive_updated",
+  "top_k": 20,
+  "sequence_length": 5
+}

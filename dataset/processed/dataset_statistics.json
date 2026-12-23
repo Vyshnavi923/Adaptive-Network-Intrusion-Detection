@@ -1,0 +1,146 @@
+{
+  "timestamp": "2026-12-22T18:08:35+00:00",
+  "mode": "multiclass",
+  "raw_train": {
+    "records": 125973,
+    "features": 41,
+    "columns": 43,
+    "has_label": true,
+    "has_difficulty": true,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "feature_duplicate_rows": 16,
+    "normal_records": 67343,
+    "attack_records": 58630,
+    "attack_percentage": 46.54171925730117,
+    "unique_labels": 23,
+    "category_counts": {
+      "Normal": 67343,
+      "DoS": 45927,
+      "Probe": 11656,
+      "R2L": 995,
+      "U2R": 52
+    },
+    "top_labels": {
+      "normal": 67343,
+      "neptune": 41214,
+      "satan": 3633,
+      "ipsweep": 3599,
+      "portsweep": 2931,
+      "smurf": 2646,
+      "nmap": 1493,
+      "back": 956,
+      "teardrop": 892,
+      "warezclient": 890,
+      "pod": 201,
+      "guess_passwd": 53,
+      "buffer_overflow": 30,
+      "warezmaster": 20,
+      "land": 18
+    },
+    "missing_columns": {},
+    "numeric_feature_count": 38,
+    "categorical_feature_count": 3,
+    "categorical_cardinalities": {
+      "protocol_type": 3,
+      "service": 70,
+      "flag": 11
+    },
+    "difficulty_min": 0.0,
+    "difficulty_max": 21.0,
+    "difficulty_mean": 19.50406039389393
+  },
+  "raw_test": {
+    "records": 22544,
+    "features": 41,
+    "columns": 43,
+    "has_label": true,
+    "has_difficulty": true,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "feature_duplicate_rows": 57,
+    "normal_records": 9711,
+    "attack_records": 12833,
+    "attack_percentage": 56.92423704755145,
+    "unique_labels": 38,
+    "category_counts": {
+      "Normal": 9711,
+      "DoS": 7460,
+      "R2L": 2885,
+      "Probe": 2421,
+      "U2R": 67
+    },
+    "top_labels": {
+      "normal": 9711,
+      "neptune": 4657,
+      "guess_passwd": 1231,
+      "mscan": 996,
+      "warezmaster": 944,
+      "apache2": 737,
+      "satan": 735,
+      "processtable": 685,
+      "smurf": 665,
+      "back": 359,
+      "snmpguess": 331,
+      "saint": 319,
+      "mailbomb": 293,
+      "snmpgetattack": 178,
+      "portsweep": 157
+    },
+    "missing_columns": {},
+    "numeric_feature_count": 38,
+    "categorical_feature_count": 3,
+    "categorical_cardinalities": {
+      "protocol_type": 3,
+      "service": 64,
+      "flag": 11
+    },
+    "difficulty_min": 0.0,
+    "difficulty_max": 21.0,
+    "difficulty_mean": 18.017964868701206
+  },
+  "split_shapes": {
+    "train_fit_raw": [
+      107077,
+      43
+    ],
+    "validation_raw": [
+      18896,
+      43
+    ],
+    "test_raw": [
+      22544,
+      43
+    ],
+    "train_fit_preprocessed": [
+      107077,
+      122
+    ],
+    "validation_preprocessed": [
+      18896,
+      122
+    ],
+    "test_preprocessed": [
+      22544,
+      122
+    ],
+    "train_fit_selected": [
+      107077,
+      20
+    ],
+    "validation_selected": [
+      18896,
+      20
+    ],
+    "test_selected": [
+      22544,
+      20
+    ]
+  },
+  "preprocessing_summary": {
+    "original_features": 41,
+    "numeric_features": 38,
+    "categorical_features": 3,
+    "processed_features": 122
+  }
+}

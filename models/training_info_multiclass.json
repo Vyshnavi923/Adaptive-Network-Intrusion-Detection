@@ -1,0 +1,35 @@
+{
+  "mode": "multiclass",
+  "class_names": [
+    "Normal",
+    "DoS",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "num_classes": 5,
+  "sequence_length": 5,
+  "top_k": 20,
+  "total_processed_features": 122,
+  "epochs_requested": 30,
+  "epochs_trained": 30,
+  "batch_size": 128,
+  "lstm_units": 64,
+  "dense_units": 32,
+  "dropout": 0.3,
+  "learning_rate": 0.001,
+  "training_seconds": 344.49406960001215,
+  "rf_training_seconds": 10.94443949998822,
+  "lstm_training_seconds": 333.54963010002393,
+  "prediction_seconds": 1.302219899953343,
+  "timestamp": "2026-12-22T18:08:35+00:00",
+  "model_version": "initial",
+  "window_alignment_note": "Causal left-edge padding is applied to the first (sequence_length - 1) rows so every record receives a 1-to-1 aligned prediction. Windows follow file row order as an experimental approximation, not proven chronological timestamps.",
+  "multiclass_classes": {
+    "0": "Normal",
+    "1": "DoS",
+    "2": "Probe",
+    "3": "R2L",
+    "4": "U2R"
+  }
+}

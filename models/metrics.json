@@ -1,0 +1,86 @@
+{
+  "mode": "binary",
+  "class_names": [
+    "Normal",
+    "Attack"
+  ],
+  "accuracy": 0.9445107398568019,
+  "precision": 0.95461879790238,
+  "recall": 0.9342676667982629,
+  "f1_score": 0.9443335993615323,
+  "macro_precision": 0.9446495323368315,
+  "macro_recall": 0.9445887432187707,
+  "macro_f1": 0.9445101779519794,
+  "weighted_precision": 0.9447248768259904,
+  "weighted_recall": 0.9445107398568019,
+  "weighted_f1": 0.9445088434280263,
+  "specificity": 0.9549098196392786,
+  "false_positive_rate": 0.045090180360721446,
+  "false_alarm_rate": 0.045090180360721446,
+  "false_negative_rate": 0.06573233320173708,
+  "balanced_accuracy": 0.9445887432187707,
+  "confusion_matrix": [
+    [
+      14295,
+      675
+    ],
+    [
+      999,
+      14199
+    ]
+  ],
+  "true_negative": 14295,
+  "false_positive": 675,
+  "false_negative": 999,
+  "true_positive": 14199,
+  "per_class": {
+    "Normal": {
+      "precision": 0.9346802667712829,
+      "recall": 0.9549098196392786,
+      "f1_score": 0.9446867565424266,
+      "support": 14970,
+      "false_positive_rate": 0.06573233320173708
+    },
+    "Attack": {
+      "precision": 0.95461879790238,
+      "recall": 0.9342676667982629,
+      "f1_score": 0.9443335993615323,
+      "support": 15198,
+      "false_positive_rate": 0.045090180360721446
+    }
+  },
+  "classification_report": {
+    "Normal": {
+      "precision": 0.9346802667712829,
+      "recall": 0.9549098196392786,
+      "f1-score": 0.9446867565424266,
+      "support": 14970.0
+    },
+    "Attack": {
+      "precision": 0.95461879790238,
+      "recall": 0.9342676667982629,
+      "f1-score": 0.9443335993615323,
+      "support": 15198.0
+    },
+    "accuracy": 0.9445107398568019,
+    "macro avg": {
+      "precision": 0.9446495323368315,
+      "recall": 0.9445887432187707,
+      "f1-score": 0.9445101779519794,
+      "support": 30168.0
+    },
+    "weighted avg": {
+      "precision": 0.9447248768259904,
+      "recall": 0.9445107398568019,
+      "f1-score": 0.9445088434280263,
+      "support": 30168.0
+    }
+  },
+  "total_records": 30168,
+  "prediction_seconds": 3.937993000000006,
+  "roc_auc": 0.9907165056084885,
+  "pr_auc": 0.9912399376278451,
+  "update_seconds": 488.5900349000003,
+  "evaluated_on": "combined_validation",
+  "training_seconds": 297.30004380003083
+}
